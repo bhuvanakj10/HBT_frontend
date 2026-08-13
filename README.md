@@ -87,7 +87,7 @@ The application follows a simple client-server architecture.
 |       SQLite          |
 |      Database         |
 +-----------------------+
-Frontend
+i.Frontend
 The Flutter application provides the user interface for:
 Viewing the weekly timesheet
 Selecting dates
@@ -97,7 +97,7 @@ Calculating weekly hours
 Saving timesheet data
 Filtering current and previous week timesheets
 The frontend communicates with the backend through REST APIs.
-Backend
+ii.Backend
 The FastAPI backend handles:
 Job code management
 Timesheet creation
@@ -111,13 +111,13 @@ SQLite is used as the database.
 The database contains the following main tables:
 Employees
 Stores employee information.
-EmployeeID
-Name
-Jobs
+  EmployeeID
+  Name
+  Jobs
 Stores available job codes.
-JobID
-JobCode
-JobDescription
+  JobID
+  JobCode
+  JobDescription
 Timesheets
 Stores weekly timesheet information.
 TimesheetID
@@ -158,21 +158,19 @@ Update Timesheet
 PUT /timesheet
 Updates an existing timesheet.
 5. Assumptions
+
 The following assumptions were made while implementing the application:
-A default employee is created automatically when the backend starts for the first time.
-The default employee ID is 1.
-The application currently supports a single default employee.
-Job codes are stored in the database and can be retrieved through the API.
-Each timesheet belongs to one employee and one week.
-Monday is considered the first day of the week.
-A week contains seven days from Monday to Sunday.
-Working hours for a single date cannot exceed 24 hours.
-Hours can be entered as decimal values, for example:
-7
-7.5
-8
-Saving a timesheet replaces the existing entries for that particular employee and week.
-SQLite is used for simplicity and local development.
-Authentication and authorization are not implemented because they were outside the scope of the assignment.
-The backend currently uses CORS configuration that allows requests from all origins for development purposes.
-The application is designed to work on Android and web platforms supported by Flutter.
+1.A default employee is created automatically when the backend starts for the first time.
+2.The default employee ID is 1.
+3.The application currently supports a single default employee.
+4.Job codes are stored in the database and can be retrieved through the API.
+5.Each timesheet belongs to one employee and one week.
+6.Monday is considered the first day of the week.
+7.A week contains seven days from Monday to Sunday.
+8.Working hours for a single date cannot exceed 24 hours.
+9.Hours can be entered as decimal values,such as 7.5 to 8.0
+10.Saving a timesheet replaces the existing entries for that particular employee and week.
+11.SQLite is used for simplicity and local development.
+12.Authentication and authorization are not implemented because they were outside the scope of the assignment.
+13.The backend currently uses CORS configuration that allows requests from all origins for development purposes.
+14.The application is designed to work on Android and web platforms supported by Flutter.
