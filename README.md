@@ -46,21 +46,21 @@ The application uses a simple Flutter + FastAPI architecture.
 |       SQLite         |
 |      Database        |
 +----------------------+
-Frontend
-Flutter handles:
-Login UI
-Timesheet entry
-Job code selection
-Weekly hours
-Timesheet report
-Navigation and UI validation
-Backend
-FastAPI handles:
-Job codes
-Timesheet data
-Weekly date calculation
-Saving and retrieving timesheets
-Working-hour validation
+i.Frontend
+ Flutter handles:
+ Login UI
+ Timesheet entry
+ Job code selection
+ Weekly hours
+ Timesheet report
+ Navigation and UI validation
+ii.Backend
+ FastAPI handles:
+ Job codes
+ Timesheet data
+ Weekly date calculation
+ Saving and retrieving timesheets
+ Working-hour validation
 3. Assumptions
 
 1.The application uses a default employee for the current implementation.
@@ -69,7 +69,7 @@ Working-hour validation
 
 3.The application uses predefined job codes for demonstration.
 
-4.Monday is considered the first day of the week.
+4. Monday is considered the first day of the week.
 
 5.A maximum of 24 working hours is allowed per day.
 
