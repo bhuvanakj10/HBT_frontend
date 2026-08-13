@@ -62,10 +62,17 @@ Weekly date calculation
 Saving and retrieving timesheets
 Working-hour validation
 3. Assumptions
-The application uses a default employee for the current implementation.
-Login is currently a UI-level validation and does not use backend authentication.
-The application uses predefined job codes for demonstration.
-Monday is considered the first day of the week.
-A maximum of 24 working hours is allowed per day.
-The frontend is configured to communicate with the local FastAPI server at http://127.0.0.1:8000.
-The application is intended to support Flutter Web and Android.
+
+1.The application uses a default employee for the current implementation.
+
+2.Login is currently a UI-level validation and does not use backend authentication.
+
+3.The application uses predefined job codes for demonstration.
+
+4.Monday is considered the first day of the week.
+
+5.A maximum of 24 working hours is allowed per day.
+
+6.The frontend is configured to communicate with the local FastAPI server at http://127.0.0.1:8000.
+
+7.The application is intended to support Flutter Web and Android.
