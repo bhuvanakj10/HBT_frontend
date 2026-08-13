@@ -47,20 +47,20 @@ The application uses a simple Flutter + FastAPI architecture.
 |      Database        |
 +----------------------+
 i.Frontend
- Flutter handles:
- Login UI
- Timesheet entry
- Job code selection
- Weekly hours
- Timesheet report
- Navigation and UI validation
+- Flutter handles:
+- Login UI
+- Timesheet entry
+- Job code selection
+- Weekly hours
+- Timesheet report
+- Navigation and UI validation
 ii.Backend
- FastAPI handles:
- Job codes
- Timesheet data
- Weekly date calculation
- Saving and retrieving timesheets
- Working-hour validation
+- FastAPI handles:
+- Job codes
+- Timesheet data
+- Weekly date calculation
+- Saving and retrieving timesheets
+- Working-hour validation
 3. Assumptions
 
 1.The application uses a default employee for the current implementation.
